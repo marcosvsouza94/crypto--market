@@ -2,7 +2,7 @@
 
 Aplicação web para acompanhamento de preços de criptomoedas em tempo real.
 
-Sobre o projeto
+Sobre o projeto:
 O Crypto Market foi desenvolvido para exibir cotações atualizadas das principais criptomoedas do mercado, facilitando a consulta de valores de forma rápida e intuitiva.
 
  Tecnologias utilizadas:
