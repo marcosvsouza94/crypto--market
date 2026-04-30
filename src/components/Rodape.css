@@ -1,0 +1,78 @@
+.rodape {
+  background: #222531;
+  border-top: 1px solid #2A2E39;
+  margin-top: 60px;
+  color: #A1A7BB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.rodape-conteudo {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 32px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+}
+
+.rodape-col h4 {
+  color: #FFFFFF;
+  font-size: 16px;
+  margin: 0 0 16px 0;
+  font-weight: 600;
+}
+
+.rodape-col p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.rodape-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.rodape-col ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.rodape-col a {
+  color: #A1A7BB;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.rodape-col a:hover {
+  color: #3861FB;
+}
+
+.rodape-baixo {
+  border-top: 1px solid #2A2E39;
+  padding: 20px 32px;
+  text-align: center;
+}
+
+.rodape-baixo p {
+  margin: 4px 0;
+  font-size: 13px;
+}
+
+.aviso {
+  opacity: 0.6;
+  font-size: 12px !important;
+}
+
+@media (max-width: 768px) {
+  .rodape-conteudo {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 32px 20px;
+  }
+  
+  .rodape-baixo {
+    padding: 20px;
+  }
+}

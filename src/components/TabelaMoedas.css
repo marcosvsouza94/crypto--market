@@ -1,0 +1,169 @@
+.tabela-container {
+  padding: 24px 32px;
+  color: white;
+  background: #171924;
+  min-height: 100vh;
+}
+
+.tabela-container h2 {
+  margin: 0 0 20px 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.tabela-carregando {
+  color: #A1A7BB;
+  text-align: center;
+  padding: 40px;
+  font-size: 16px;
+}
+
+.tabela-moedas {
+  width: 100%;
+  border-collapse: collapse;
+  background: #222531;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #2a2e39;
+}
+
+/* Header */
+.tabela-moedas thead {
+  background: #2a2e39;
+}
+
+.tabela-moedas th {
+  padding: 14px 16px;
+  text-align: left;
+  color: #A1A7BB;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Alinha números à direita */
+.tabela-moedas th:nth-child(1) {
+  text-align: center;
+  width: 50px;
+}
+
+.tabela-moedas th:nth-child(3),
+.tabela-moedas th:nth-child(4),
+.tabela-moedas th:nth-child(5),
+.tabela-moedas th:nth-child(6) {
+  text-align: right;
+}
+
+.tabela-moedas td {
+  padding: 16px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.tabela-moedas tr {
+  border-bottom: 1px solid #2a2e39;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.tabela-moedas tr:last-child {
+  border-bottom: none;
+}
+
+.tabela-moedas tr:hover {
+  background: #2a2e39;
+}
+
+/* Coluna Nome */
+.col-nome {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.col-nome img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+
+.moeda-nome {
+  font-weight: 600;
+  color: white;
+}
+
+.moeda-sigla {
+  color: #A1A7BB;
+  font-size: 13px;
+  margin-left: 8px;
+}
+
+/* Números alinhados */
+.tabela-moedas td:nth-child(1) {
+  color: #A1A7BB;
+  text-align: center;
+  width: 50px;
+  font-weight: 600;
+}
+
+.tabela-moedas td:nth-child(3),
+.tabela-moedas td:nth-child(4),
+.tabela-moedas td:nth-child(5),
+.tabela-moedas td:nth-child(6) {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Cores variação */
+.verde { 
+  color: #16C784; 
+  font-weight: 600;
+}
+
+.vermelho { 
+  color: #EA3943; 
+  font-weight: 600;
+}
+
+/* Responsivo */
+@media (max-width: 1024px) {
+  /* Esconde Volume */
+  .tabela-moedas th:nth-child(6),
+  .tabela-moedas td:nth-child(6) {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .tabela-container {
+    padding: 16px;
+  }
+
+  .tabela-container h2 {
+    font-size: 20px;
+  }
+
+  .tabela-moedas th,
+  .tabela-moedas td {
+    padding: 12px 8px;
+    font-size: 13px;
+  }
+
+  .col-nome img {
+    width: 24px;
+    height: 24px;
+  }
+
+  /* Esconde Market Cap */
+  .tabela-moedas th:nth-child(5),
+  .tabela-moedas td:nth-child(5) {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .moeda-sigla {
+    display: none;
+  }
+}
